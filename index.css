@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  background: #6faef7; 
+  color: #61b3ff;
+}
+
+
+header {
+  width: 100%;
+  padding: 20px 60px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgb(64, 147, 255); 
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+header .brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #000000; 
+}
+
+header .menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+header .menu li a {
+  text-decoration: none;
+  color: #000000;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+header .menu li a:hover {
+  color: #000000;
+}
+
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 120px 60px 60px;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.hero-content h1 span {
+  color: #050505;
+}
+
+.hero-content p {
+  max-width: 500px;
+  margin-bottom: 25px;
+  color: #020202;
+}
+
+.hero-actions a {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #278cff;
+  color: #000000;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.hero-actions a:hover {
+  background: #020202; 
+}
+
+.stats-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background: #318aff;
+  border-radius: 10px;
+  width: 150px;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.stat-box:hover {
+  transform: scale(1.05);
+}
+
+.stat-box h2 {
+  margin: 0;
+  font-size: 24px;
+  color: #000000;
+  font-weight: bold;
+}
+
+.stat-box p {
+  margin: 5px 0 0;
+  font-size: 14px;
+  color: #000000;
+}
+
+
+@media (max-width: 768px) {
+  .stats-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .stat-box {
+    width: 200px;
+  }
+}
+.hero-media img {
+  width: 600px;
+  max-width: 100%; 
+  border-radius: 40px;
+  box-shadow: 0 8px 25px rgba(43, 117, 228, 0.2);
+}
